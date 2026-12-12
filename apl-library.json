@@ -1,0 +1,20 @@
+{
+  "name": "rison",
+  "package": "rison",
+  "version": "1.0.0",
+  "title": "مكتبة rison للغة APL",
+  "description": "مكتبة rison للغة APL. كلمات عربية للغة APL تلف حزمة rison.",
+  "entry": "rison_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rison"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rison"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rison"
+}
